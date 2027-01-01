@@ -10,7 +10,7 @@
 <style>
 *{box-sizing:border-box;scroll-behavior:smooth}
 body{margin:0;background:#080b12;color:#fff;font-family:Arial,sans-serif;line-height:1.6}
-header{display:flex;justify-content:space-between;align-items:center;padding:20px 6%;border-bottom:1px solid #202b40;background:#080b12}
+header{position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:20px 6%;border-bottom:1px solid #202b40;background:#080b12}
 .logo{font-size:23px;font-weight:900;letter-spacing:-1px}
 .logo span{color:#398aff}
 a{text-decoration:none;color:inherit}
@@ -22,8 +22,9 @@ h1 span{color:#398aff}
 .hero p{color:#aab6ca;max-width:620px;margin:25px auto;font-size:18px}
 .btn{display:inline-block;background:#2475ff;color:white;padding:15px 28px;border-radius:9px;font-weight:bold;border:0;cursor:pointer;font-size:15px}
 .btn:hover{background:#1458ce}
-.outline{background:transparent;border:1px solid #398aff;margin-top:12px}
-section{padding:65px 6%;max-width:1250px;margin:auto}
+.outline{background:transparent;border:1px solid #398aff}
+.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+section{padding:65px 6%;max-width:1250px;margin:auto;scroll-margin-top:90px}
 h2{font-size:36px;text-align:center;line-height:1.2}
 .subtitle{text-align:center;color:#aab6ca;margin-bottom:40px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
@@ -43,22 +44,40 @@ label{font-size:14px;color:#c7d1e1}
 footer{text-align:center;padding:35px;color:#8492a8;border-top:1px solid #202b40;font-size:13px}
 .notice{font-size:13px;color:#aab6ca}
 .email{color:#70acff;overflow-wrap:anywhere}
+.portfolio{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.project{overflow:hidden;background:#101722;border:1px solid #26344b;border-radius:18px}
+.project:hover{border-color:#398aff}
+.preview{height:310px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;background:linear-gradient(0deg,#000b,#0005),url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1000&q=80') center/cover,#17140f}
+.preview h3{font-family:Georgia,serif;font-size:34px;font-weight:normal;color:#d5b77e;line-height:1.2;margin:15px 0}
+.preview span{font-size:11px;letter-spacing:4px;color:#d5b77e}
+.project-info{padding:25px}
+.project-info h3{margin:10px 0;font-size:23px}
+.project-info p{color:#aab6ca}
+.project-info .btn{width:100%;text-align:center}
+.features{display:flex;flex-wrap:wrap;gap:7px;margin:20px 0}
+.features span{font-size:11px;background:#1c2a40;color:#b4d3ff;border-radius:5px;padding:5px 9px}
+.future{min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px dashed #33415a;background:#0d121c;border-radius:18px;padding:30px}
+.future p{color:#aab6ca}
 @media(max-width:600px){
-header{padding:18px}
-nav a{margin-left:8px;font-size:12px}
+header{padding:15px;flex-wrap:wrap;gap:8px}
+nav{display:flex;gap:12px}
+nav a{margin:0;font-size:12px}
 .logo{font-size:19px}
 .hero{padding:75px 20px}
 section{padding:45px 20px}
 .contact{padding:22px}
+.preview{height:260px}
+.portfolio{grid-template-columns:1fr}
 }
 </style>
 </head>
 <body>
 
 <header>
-<div class="logo">BRAND<span>FORGE.</span></div>
+<a class="logo" href="#">BRAND<span>FORGE.</span></a>
 <nav>
 <a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
 <a href="#contact">Contact</a>
 </nav>
 </header>
@@ -67,9 +86,11 @@ section{padding:45px 20px}
 <div class="tag">INDEPENDENT DIGITAL STUDIO</div>
 <h1>Build your brand.<br><span>Grow your business.</span></h1>
 <p>Professional websites, powerful branding and digital design. Helping ambitious businesses make their mark without breaking the bank.</p>
+
+<div class="buttons">
 <a class="btn" href="#contact">Get a free quote →</a>
-<br>
-<a class="btn outline" href="mailto:quickdigitalstudio.uk@gmail.com">Email us</a>
+<a class="btn outline" href="#portfolio">View our work</a>
+</div>
 </div>
 
 <section id="services">
@@ -124,8 +145,56 @@ section{padding:45px 20px}
 </div>
 </section>
 
+<section id="portfolio">
+<div class="tag" style="text-align:center">DESIGNED BY BRANDFORGE</div>
+<h2>Our Work.</h2>
+<p class="subtitle">Explore our interactive demonstration websites and discover what we could create for your business.</p>
+
+<div class="portfolio">
+
+<article class="project">
+
+<a href="barber-demo.html" aria-label="Open barbershop demonstration">
+<div class="preview">
+<span>PREMIUM BARBERSHOP</span>
+<h3>THE GENTLEMEN'S<br>CLUB</h3>
+<span>LOOK SHARP. FEEL SHARPER.</span>
+</div>
+</a>
+
+<div class="project-info">
+<div class="label">DEMONSTRATION WEBSITE</div>
+<h3>The Gentlemen's Club</h3>
+<p>A luxury black and gold barbershop website featuring service prices, photography, opening hours and an interactive example booking system.</p>
+
+<div class="features">
+<span>Mobile friendly</span>
+<span>Luxury design</span>
+<span>Booking demo</span>
+</div>
+
+<a class="btn" href="barber-demo.html">View Live Demo →</a>
+</div>
+
+</article>
+
+<div class="future">
+<div class="symbol">＋</div>
+<h3>Your business could be next.</h3>
+<p>Let's create a website that reflects your brand, showcases your services and helps customers find you.</p>
+<a class="btn outline" href="#contact" onclick="choose('Website design')">Request your website</a>
+</div>
+
+</div>
+
+<p class="notice" style="text-align:center;margin-top:25px">
+Portfolio examples are fictional demonstration projects, not previous client commissions.
+</p>
+</section>
+
 <section>
 <h2>Why BrandForge?</h2>
+
 <div class="grid">
 
 <div class="card">
@@ -144,6 +213,33 @@ section{padding:45px 20px}
 <div class="symbol">↗</div>
 <h3>Built for business</h3>
 <p>Modern designs focused on helping customers discover your business.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>How it works.</h2>
+<p class="subtitle">From your first idea to your new website.</p>
+
+<div class="grid">
+
+<div class="card">
+<div class="label">STEP 01</div>
+<h3>Tell us your idea</h3>
+<p>Let us know about your business, your style and what you need.</p>
+</div>
+
+<div class="card">
+<div class="label">STEP 02</div>
+<h3>Agree your design</h3>
+<p>We'll discuss the project, confirm the price and agree what is included before starting.</p>
+</div>
+
+<div class="card">
+<div class="label">STEP 03</div>
+<h3>Launch your brand</h3>
+<p>Review your finished design and arrange the launch of your new website.</p>
 </div>
 
 </div>
