@@ -5,73 +5,102 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080b12">
-<title>BrandForge Digital | Build Your Brand</title>
-<meta name="description" content="Affordable website design, branding and digital services for businesses.">
+<title>BrandForge Digital</title>
+<meta name="description" content="Affordable website design, branding and digital services.">
 <style>
 *{box-sizing:border-box;scroll-behavior:smooth}
-body{margin:0;background:#080b12;color:#fff;font-family:Arial,sans-serif;line-height:1.6}
-header{position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:20px 6%;border-bottom:1px solid #202b40;background:#080b12}
-.logo{font-size:23px;font-weight:900;letter-spacing:-1px}
-.logo span{color:#398aff}
+[hidden]{display:none!important}
+body{margin:0;background:#080b12;color:white;font-family:Arial,sans-serif;line-height:1.6}
 a{text-decoration:none;color:inherit}
-nav a{font-size:14px;margin-left:15px}
-.hero{text-align:center;padding:100px 20px;background:radial-gradient(ellipse at top,#142e58,transparent 75%)}
-.tag{color:#70acff;font-size:12px;font-weight:bold;letter-spacing:3px}
-h1{font-size:clamp(42px,8vw,85px);line-height:1.05;letter-spacing:-2px;margin:25px auto;max-width:900px}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+header{position:sticky;top:0;z-index:20;background:#080b12;border-bottom:1px solid #26344b;padding:18px 5%;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.logo{font-size:24px;font-weight:900;letter-spacing:-1px}
+.logo span{color:#398aff}
+nav{display:flex;gap:15px;font-size:13px}
+.hero{text-align:center;padding:95px 20px;background:radial-gradient(ellipse at top,#163663,transparent 75%)}
+.tag{font-size:11px;font-weight:bold;letter-spacing:3px;color:#70acff}
+h1{font-size:clamp(42px,8vw,85px);line-height:1.05;letter-spacing:-2px;margin:25px 0}
 h1 span{color:#398aff}
 .hero p{color:#aab6ca;max-width:620px;margin:25px auto;font-size:18px}
-.btn{display:inline-block;background:#2475ff;color:white;padding:15px 28px;border-radius:9px;font-weight:bold;border:0;cursor:pointer;font-size:15px}
-.btn:hover{background:#1458ce}
+.btn{display:inline-block;background:#2475ff;color:white;border:0;border-radius:9px;padding:14px 23px;font-weight:bold;font-size:14px}
+.btn:hover{filter:brightness(1.15)}
 .outline{background:transparent;border:1px solid #398aff}
-.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-section{padding:65px 6%;max-width:1250px;margin:auto;scroll-margin-top:90px}
-h2{font-size:36px;text-align:center;line-height:1.2}
-.subtitle{text-align:center;color:#aab6ca;margin-bottom:40px}
+.buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+section{max-width:1250px;margin:auto;padding:65px 6%;scroll-margin-top:100px}
+h2{text-align:center;font-size:36px;line-height:1.2}
+.subtitle{text-align:center;color:#aab6ca;margin-bottom:35px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
-.card{background:#101722;border:1px solid #26344b;padding:28px;border-radius:16px}
-.card:hover{border-color:#398aff}
-.symbol{font-size:32px;color:#398aff}
+.card{background:#101722;border:1px solid #26344b;padding:25px;border-radius:16px}
 .card p{color:#aab6ca}
-.price{font-size:38px;font-weight:bold;color:#70acff}
+.label{color:#70acff;font-size:11px;font-weight:bold;letter-spacing:2px}
+.price{font-size:36px;color:#70acff;font-weight:bold}
 .price small{font-size:14px;color:#aab6ca}
 ul{padding-left:20px;color:#c7d1e1}
-.featured{border:1px solid #398aff}
-.label{color:#70acff;font-size:12px;letter-spacing:2px;font-weight:bold}
-.contact{background:#101722;border-radius:20px;padding:35px;max-width:750px;margin:auto}
-input,select,textarea{width:100%;padding:15px;margin:8px 0 18px;background:#080b12;color:white;border:1px solid #33415a;border-radius:8px;font:inherit}
+.portfolio{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+.project{background:#101722;border:1px solid #26344b;border-radius:17px;overflow:hidden}
+.project:hover{border-color:#398aff}
+.cover{height:245px;background-size:cover;background-position:center;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;color:white}
+.cover strong{font-size:29px;line-height:1.15;letter-spacing:2px;text-shadow:0 2px 15px #000}
+.cover small{font-size:10px;letter-spacing:3px;margin-top:12px}
+.project-info{padding:22px}
+.project-info p{color:#aab6ca;font-size:14px}
+.project-info .btn{width:100%;text-align:center}
+.contact{background:#101722;border:1px solid #26344b;padding:28px;border-radius:16px;max-width:750px;margin:auto}
+input,select,textarea{width:100%;padding:14px;margin:8px 0 18px;background:#080b12;color:white;border:1px solid #33415a;border-radius:8px}
 textarea{min-height:120px}
-label{font-size:14px;color:#c7d1e1}
-footer{text-align:center;padding:35px;color:#8492a8;border-top:1px solid #202b40;font-size:13px}
+label{font-size:13px}
 .notice{font-size:13px;color:#aab6ca}
 .email{color:#70acff;overflow-wrap:anywhere}
-.portfolio{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
-.project{overflow:hidden;background:#101722;border:1px solid #26344b;border-radius:18px}
-.project:hover{border-color:#398aff}
-.preview{height:310px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;background:linear-gradient(0deg,#000b,#0005),url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1000&q=80') center/cover,#17140f}
-.preview h3{font-family:Georgia,serif;font-size:34px;font-weight:normal;color:#d5b77e;line-height:1.2;margin:15px 0}
-.preview span{font-size:11px;letter-spacing:4px;color:#d5b77e}
-.project-info{padding:25px}
-.project-info h3{margin:10px 0;font-size:23px}
-.project-info p{color:#aab6ca}
-.project-info .btn{width:100%;text-align:center}
-.features{display:flex;flex-wrap:wrap;gap:7px;margin:20px 0}
-.features span{font-size:11px;background:#1c2a40;color:#b4d3ff;border-radius:5px;padding:5px 9px}
-.future{min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px dashed #33415a;background:#0d121c;border-radius:18px;padding:30px}
-.future p{color:#aab6ca}
+footer{text-align:center;border-top:1px solid #26344b;padding:35px;color:#aab6ca;font-size:13px}
+
+/* DEMONSTRATION WEBSITES */
+
+#demo{background:var(--bg);color:var(--fg);min-height:100vh}
+.demo-bar{position:sticky;top:0;z-index:30;background:#080b12;color:white;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:11px}
+.demo-back{background:#2475ff;color:white;border:0;padding:10px 13px;border-radius:7px;font-size:12px}
+.demo-header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;padding:25px 6%;border-bottom:1px solid #8884}
+.demo-logo{font-size:24px;font-weight:900;letter-spacing:1px}
+.demo-logo span{color:var(--accent)}
+.demo-nav{display:flex;gap:15px;font-size:13px}
+.demo-hero{min-height:510px;padding:70px 7%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;color:white;background-size:cover;background-position:center}
+.demo-hero h1{max-width:850px}
+.demo-hero p{max-width:580px;font-size:18px;color:#eee}
+.demo-hero .tag{color:var(--accent)}
+.demo-btn{background:var(--accent);color:var(--buttonText);padding:15px 24px;border:0;border-radius:6px;font-weight:900;display:inline-block}
+.demo-card{background:var(--panel);border:1px solid #8883;padding:25px;border-radius:12px}
+.demo-card h3{font-size:23px;margin:10px 0}
+.demo-price{color:var(--accent);font-size:28px;font-weight:bold}
+.demo-icon{font-size:32px}
+.demo-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}
+.demo-gallery img{width:100%;height:250px;object-fit:cover;border-radius:10px;background:var(--panel)}
+.demo-form{max-width:650px;margin:auto;padding:25px;background:var(--panel);border-radius:12px}
+.demo-form input,.demo-form select,.demo-form textarea{background:var(--bg);color:var(--fg);border:1px solid #8886}
+.demo-note{text-align:center;font-size:13px;opacity:.75}
+.demo-footer{text-align:center;padding:35px;border-top:1px solid #8884}
+.demo-footer a{color:var(--accent)}
+.demo-hours{max-width:600px;margin:auto}
+.hour{display:flex;justify-content:space-between;padding:12px;border-bottom:1px solid #8884}
+#basket{background:var(--panel);padding:25px;border-radius:12px;margin-top:25px}
+.basket-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #8884}
+.remove{border:1px solid #8886;background:transparent;color:var(--fg);padding:5px 10px;border-radius:5px}
 @media(max-width:600px){
-header{padding:15px;flex-wrap:wrap;gap:8px}
-nav{display:flex;gap:12px}
-nav a{margin:0;font-size:12px}
-.logo{font-size:19px}
-.hero{padding:75px 20px}
+header{padding:15px}
+.logo{font-size:20px}
+nav{font-size:12px}
+.hero{padding:65px 20px}
 section{padding:45px 20px}
-.contact{padding:22px}
-.preview{height:260px}
+h2{font-size:30px}
 .portfolio{grid-template-columns:1fr}
+.demo-hero{min-height:450px;padding:45px 20px}
+.demo-logo{font-size:20px}
+.demo-header{padding:20px}
 }
 </style>
 </head>
 <body>
+
+<div id="mainSite">
 
 <header>
 <a class="logo" href="#">BRAND<span>FORGE.</span></a>
@@ -86,7 +115,6 @@ section{padding:45px 20px}
 <div class="tag">INDEPENDENT DIGITAL STUDIO</div>
 <h1>Build your brand.<br><span>Grow your business.</span></h1>
 <p>Professional websites, powerful branding and digital design. Helping ambitious businesses make their mark without breaking the bank.</p>
-
 <div class="buttons">
 <a class="btn" href="#contact">Get a free quote →</a>
 <a class="btn outline" href="#portfolio">View our work</a>
@@ -99,17 +127,16 @@ section{padding:45px 20px}
 
 <div class="grid">
 
-<div class="card featured">
+<div class="card">
 <div class="label">WEBSITE DESIGN</div>
 <h3>Launch your business online</h3>
 <div class="price"><small>From</small> £99</div>
-<p>A modern website designed around your business.</p>
 <ul>
 <li>Professional landing page</li>
 <li>Mobile-friendly design</li>
 <li>Contact information</li>
 <li>Basic SEO setup</li>
-<li>Custom colours and branding</li>
+<li>Custom branding</li>
 </ul>
 <a class="btn" href="#contact" onclick="choose('Website design')">Get started</a>
 </div>
@@ -118,7 +145,6 @@ section{padding:45px 20px}
 <div class="label">LOGO & BRANDING</div>
 <h3>Make your brand stand out</h3>
 <div class="price"><small>From</small> £25</div>
-<p>Give your business a distinctive visual identity.</p>
 <ul>
 <li>Custom logo concept</li>
 <li>Brand colours</li>
@@ -132,7 +158,6 @@ section{padding:45px 20px}
 <div class="label">SOCIAL MEDIA</div>
 <h3>Get your business noticed</h3>
 <div class="price"><small>From</small> £15</div>
-<p>Eye-catching graphics to promote your services.</p>
 <ul>
 <li>Promotional graphics</li>
 <li>Social media posts</li>
@@ -148,109 +173,39 @@ section{padding:45px 20px}
 <section id="portfolio">
 <div class="tag" style="text-align:center">DESIGNED BY BRANDFORGE</div>
 <h2>Our Work.</h2>
-<p class="subtitle">Explore our interactive demonstration websites and discover what we could create for your business.</p>
-
-<div class="portfolio">
-
-<article class="project">
-
-<a href="barber-demo.html" aria-label="Open barbershop demonstration">
-<div class="preview">
-<span>PREMIUM BARBERSHOP</span>
-<h3>THE GENTLEMEN'S<br>CLUB</h3>
-<span>LOOK SHARP. FEEL SHARPER.</span>
-</div>
-</a>
-
-<div class="project-info">
-<div class="label">DEMONSTRATION WEBSITE</div>
-<h3>The Gentlemen's Club</h3>
-<p>A luxury black and gold barbershop website featuring service prices, photography, opening hours and an interactive example booking system.</p>
-
-<div class="features">
-<span>Mobile friendly</span>
-<span>Luxury design</span>
-<span>Booking demo</span>
-</div>
-
-<a class="btn" href="barber-demo.html">View Live Demo →</a>
-</div>
-
-</article>
-
-<div class="future">
-<div class="symbol">＋</div>
-<h3>Your business could be next.</h3>
-<p>Let's create a website that reflects your brand, showcases your services and helps customers find you.</p>
-<a class="btn outline" href="#contact" onclick="choose('Website design')">Request your website</a>
-</div>
-
-</div>
-
-<p class="notice" style="text-align:center;margin-top:25px">
-Portfolio examples are fictional demonstration projects, not previous client commissions.
+<p class="subtitle">Explore six interactive website concepts designed for different industries.</p>
+<div class="portfolio" id="projects"></div>
+<p class="notice" style="text-align:center">
+All portfolio projects are fictional demonstrations, not previous client commissions.
 </p>
 </section>
 
 <section>
 <h2>Why BrandForge?</h2>
-
 <div class="grid">
-
 <div class="card">
-<div class="symbol">⚡</div>
-<h3>Simple process</h3>
+<div class="label">01 — SIMPLE</div>
+<h3>Easy communication</h3>
 <p>Clear communication from your first enquiry to your finished design.</p>
 </div>
-
 <div class="card">
-<div class="symbol">◇</div>
-<h3>Affordable pricing</h3>
-<p>Professional digital services without expensive agency fees.</p>
+<div class="label">02 — AFFORDABLE</div>
+<h3>Clear pricing</h3>
+<p>Digital services without expensive agency fees. Agree your project price before work begins.</p>
 </div>
-
 <div class="card">
-<div class="symbol">↗</div>
+<div class="label">03 — MODERN</div>
 <h3>Built for business</h3>
-<p>Modern designs focused on helping customers discover your business.</p>
+<p>Mobile-friendly designs that showcase your services and help customers contact you.</p>
 </div>
-
-</div>
-</section>
-
-<section>
-<h2>How it works.</h2>
-<p class="subtitle">From your first idea to your new website.</p>
-
-<div class="grid">
-
-<div class="card">
-<div class="label">STEP 01</div>
-<h3>Tell us your idea</h3>
-<p>Let us know about your business, your style and what you need.</p>
-</div>
-
-<div class="card">
-<div class="label">STEP 02</div>
-<h3>Agree your design</h3>
-<p>We'll discuss the project, confirm the price and agree what is included before starting.</p>
-</div>
-
-<div class="card">
-<div class="label">STEP 03</div>
-<h3>Launch your brand</h3>
-<p>Review your finished design and arrange the launch of your new website.</p>
-</div>
-
 </div>
 </section>
 
 <section id="contact">
 <h2>Let's build something.</h2>
-<p class="subtitle">Tell us about your business and request a free quote.</p>
+<p class="subtitle">Request your free, no-obligation quote.</p>
 
 <form class="contact" id="enquiry">
-
 <label for="name">Your name</label>
 <input id="name" required placeholder="Full name">
 
@@ -272,66 +227,448 @@ Portfolio examples are fictional demonstration projects, not previous client com
 <textarea id="message" required placeholder="What would you like us to create?"></textarea>
 
 <button class="btn" type="submit">Prepare enquiry →</button>
-
-<p class="notice" id="status" aria-live="polite">
-This opens your email app so you can send your enquiry directly to us.
-</p>
-
-<p class="notice">Prefer to email us directly?</p>
+<p class="notice" id="status" aria-live="polite">Opens your email app to send your enquiry.</p>
 
 <a class="email" href="mailto:quickdigitalstudio.uk@gmail.com">
 quickdigitalstudio.uk@gmail.com
 </a>
 
-<p class="notice">
-We use your enquiry details to respond to your request and discuss your project.
-</p>
-
+<p class="notice">We use your enquiry details to respond to your request and discuss your project.</p>
 </form>
 </section>
 
 <footer>
 <div class="logo">BRAND<span>FORGE.</span></div>
 <p>Building brands. Growing businesses.</p>
-
-<a class="email" href="mailto:quickdigitalstudio.uk@gmail.com">
-quickdigitalstudio.uk@gmail.com
-</a>
-
-<p>Independent digital design studio</p>
+<a class="email" href="mailto:quickdigitalstudio.uk@gmail.com">quickdigitalstudio.uk@gmail.com</a>
 <p>© 2027 BrandForge Digital</p>
 </footer>
 
+</div>
+
+<div id="demo" hidden></div>
+
 <script>
-const CONTACT_EMAIL = "quickdigitalstudio.uk@gmail.com";
+
+const EMAIL="quickdigitalstudio.uk@gmail.com";
+
+const photo=(id,w=1200)=>
+"https://images.unsplash.com/"+id+"?auto=format&fit=crop&w="+w+"&q=80";
+
+const photos={
+barber:"photo-1503951914875-452162b0f3f1",
+building:"photo-1600585154340-be6161a56a0c",
+house:"photo-1600607687939-ce8a6c25118c",
+interior:"photo-1600210492486-724fe5c67fb0",
+cleaning:"photo-1581578731548-c64695cc6952",
+car:"photo-1492144534655-ae79c964c9d7",
+car2:"photo-1503376780353-7e6692767b70",
+car3:"photo-1549317661-bd32c8ce0db2",
+garden:"photo-1558904541-efa843a96f01",
+garden2:"photo-1585320806297-9794b3e4eeae",
+burger:"photo-1568901346375-23c9450c58cd",
+burger2:"photo-1550547660-d9450f859349",
+fries:"photo-1573080496219-bb080dd4f877"
+};
+
+const sites=[
+{
+id:"construction",
+name:"IRONSTONE",
+type:"CONSTRUCTION",
+industry:"Construction & Building",
+headline:"Built to last.",
+description:"Quality construction, modern renovations and exceptional attention to detail.",
+intro:"From small improvements to major transformations, discover a better approach to building.",
+accent:"#ff8a32",
+bg:"#101010",
+fg:"#ffffff",
+panel:"#1d1d1d",
+buttonText:"#111111",
+image:photos.building,
+gallery:[photos.building,photos.house,photos.interior],
+action:"Request a free quote",
+services:[
+["🏠","Home Extensions","Create more space with a tailored extension.","Request quote"],
+["🧱","Brickwork","Quality brickwork and structural improvements.","Request quote"],
+["🔨","Renovations","Transform tired spaces into modern homes.","Request quote"],
+["🛠️","General Building","Practical building solutions for your property.","Request quote"]
+]
+},
+{
+id:"cleaning",
+name:"PURESHINE",
+type:"CLEANING",
+industry:"Domestic & Commercial Cleaning",
+headline:"A cleaner space. A brighter day.",
+description:"Fresh, spotless spaces for homes and businesses.",
+intro:"Discover flexible cleaning packages designed around your lifestyle.",
+accent:"#087ac1",
+bg:"#f5faff",
+fg:"#152c40",
+panel:"#ffffff",
+buttonText:"#ffffff",
+image:photos.cleaning,
+gallery:[photos.cleaning,photos.interior,photos.house],
+action:"Book a clean",
+services:[
+["✨","Regular Cleaning","Routine cleaning for a fresh and comfortable home.","From £18/hr"],
+["🧽","Deep Cleaning","A detailed clean for those hard-to-reach areas.","From £90"],
+["🏡","End of Tenancy","Prepare your property for its next occupants.","From £120"],
+["🏢","Office Cleaning","Professional cleaning for your workplace.","Request quote"]
+]
+},
+{
+id:"detailing",
+name:"APEX",
+type:"AUTO DETAILING",
+industry:"Car Valeting & Detailing",
+headline:"Drive clean. Stand out.",
+description:"Premium vehicle detailing with a passion for perfection.",
+intro:"Discover detailing packages designed to bring out the best in your vehicle.",
+accent:"#ff4545",
+bg:"#0b0b0d",
+fg:"#ffffff",
+panel:"#18181c",
+buttonText:"#ffffff",
+image:photos.car,
+gallery:[photos.car,photos.car2,photos.car3],
+action:"Book your detail",
+services:[
+["🚘","Exterior Wash","Careful exterior cleaning and finishing.","From £25"],
+["🧼","Interior Valet","Vacuuming and interior surface cleaning.","From £45"],
+["💎","Full Detail","A complete interior and exterior treatment.","From £90"],
+["🛡️","Paint Protection","Protect and enhance your vehicle's finish.","Request quote"]
+]
+},
+{
+id:"landscaping",
+name:"EVERGREEN",
+type:"LANDSCAPES",
+industry:"Gardening & Landscaping",
+headline:"Make the outdoors yours.",
+description:"Beautiful outdoor spaces designed for everyday living.",
+intro:"Discover landscaping ideas that bring comfort, style and character to your garden.",
+accent:"#397a47",
+bg:"#f7f5ed",
+fg:"#203628",
+panel:"#ffffff",
+buttonText:"#ffffff",
+image:photos.garden,
+gallery:[photos.garden,photos.garden2,photos.building],
+action:"Get a garden quote",
+services:[
+["🌿","Garden Maintenance","Keep your outdoor space looking its best.","From £25/hr"],
+["🪵","Fencing","Create privacy and define your boundaries.","Request quote"],
+["🌱","Turf & Lawns","Refresh your garden with a new lawn.","Request quote"],
+["🏡","Patios & Landscaping","Transform your garden into an outdoor living space.","Request quote"]
+]
+},
+{
+id:"burgers",
+name:"STACKED",
+type:"BURGERS",
+industry:"Restaurant & Takeaway",
+headline:"Big flavour. Bigger burgers.",
+description:"Juicy burgers, crispy fries and seriously good food.",
+intro:"Explore our example takeaway menu and build your perfect meal.",
+accent:"#ffc83d",
+bg:"#101010",
+fg:"#ffffff",
+panel:"#1c1c1c",
+buttonText:"#111111",
+image:photos.burger,
+gallery:[photos.burger,photos.burger2,photos.fries],
+action:"Explore the menu",
+services:[
+["🍔","Classic Smash","Beef patty, cheese, pickles and house sauce.",7.95],
+["🍔","Double Stack","Double beef, double cheese and signature sauce.",10.95],
+["🍗","Crispy Chicken","Crispy chicken, lettuce and creamy mayo.",8.95],
+["🍟","Loaded Fries","Golden fries with cheese and house toppings.",4.95],
+["🥤","Soft Drink","A refreshing chilled soft drink.",1.95],
+["🍟","Meal Upgrade","Fries and a soft drink.",3.50]
+]
+}
+];
+
+const portfolioItems=[
+{
+id:"barber",
+name:"THE GENTLEMEN'S CLUB",
+type:"BARBERSHOP",
+industry:"Barbering & Grooming",
+image:photos.barber,
+description:"Luxury black and gold website with an interactive booking demonstration."
+},
+...sites
+];
+
+document.getElementById("projects").innerHTML=
+portfolioItems.map(s=>`
+<article class="project">
+<div class="cover" style="background-image:linear-gradient(0deg,#000b,#0005),url('${photo(s.image,800)}');background-color:#182235">
+<strong>${s.name}</strong>
+<small>${s.type}</small>
+</div>
+<div class="project-info">
+<div class="label">DEMONSTRATION WEBSITE</div>
+<h3>${s.industry}</h3>
+<p>${s.description}</p>
+<a class="btn" href="${s.id==="barber"?"barber-demo.html":"#demo-"+s.id}">
+View Live Demo →
+</a>
+</div>
+</article>
+`).join("");
 
 function choose(service){
 document.getElementById("service").value=service;
 }
 
-document.getElementById("enquiry").addEventListener("submit",function(e){
+document.getElementById("enquiry").addEventListener("submit",e=>{
 e.preventDefault();
-
-const value=id=>document.getElementById(id).value;
+const v=id=>document.getElementById(id).value;
 
 const subject="BrandForge Digital - New enquiry";
-
 const body=
 "Hello BrandForge Digital,\n\n"+
-"Name: "+value("name")+"\n"+
-"Business: "+value("business")+"\n"+
-"Email: "+value("email")+"\n"+
-"Service: "+value("service")+"\n\n"+
-"Project details:\n"+value("message")+"\n\n"+
-"Please contact me to discuss a quote.";
+"Name: "+v("name")+"\n"+
+"Business: "+v("business")+"\n"+
+"Email: "+v("email")+"\n"+
+"Service: "+v("service")+"\n\n"+
+"Project details:\n"+v("message");
 
 document.getElementById("status").textContent=
-"Your enquiry is ready. Press send in your email app to complete it.";
+"Your enquiry is ready. Press send in your email app.";
 
-window.location.href="mailto:"+CONTACT_EMAIL+
+location.href="mailto:"+EMAIL+
 "?subject="+encodeURIComponent(subject)+
 "&body="+encodeURIComponent(body);
 });
+
+let basket=[];
+let currentSite=null;
+
+function renderDemo(id){
+const s=sites.find(item=>item.id===id);
+if(!s)return;
+
+currentSite=s;
+basket=[];
+
+const demo=document.getElementById("demo");
+document.getElementById("mainSite").hidden=true;
+demo.hidden=false;
+
+for(const key of ["accent","bg","fg","panel","buttonText"]){
+demo.style.setProperty("--"+key,s[key]);
+}
+
+const food=s.id==="burgers";
+
+demo.innerHTML=`
+<div class="demo-bar">
+<a class="demo-back" href="#portfolio">← BrandForge</a>
+<span>FICTIONAL WEBSITE DEMO</span>
+</div>
+
+<div class="demo-header">
+<div class="demo-logo">${s.name} <span>${s.type}</span></div>
+<div class="demo-nav">
+<button class="remove" onclick="goTo('demoServices')">${food?"Menu":"Services"}</button>
+<button class="remove" onclick="goTo('demoGallery')">Gallery</button>
+<button class="remove" onclick="goTo('${food?"basket":"demoContact"}')">${food?"Basket":"Contact"}</button>
+</div>
+</div>
+
+<div class="demo-hero" style="background-image:linear-gradient(90deg,#000c,#0004),url('${photo(s.image,1600)}');background-color:#222">
+<div class="tag">${s.name} ${s.type}</div>
+<h1>${s.headline}</h1>
+<p>${s.description}</p>
+<button class="demo-btn" onclick="goTo('${food?"demoServices":"demoContact"}')">${s.action} →</button>
+</div>
+
+<section id="demoServices">
+<h2>${food?"Our Menu":"Our Services"}</h2>
+<p class="demo-note">${s.intro}</p>
+<div class="grid">
+${s.services.map((item,i)=>`
+<div class="demo-card">
+<div class="demo-icon">${item[0]}</div>
+<h3>${item[1]}</h3>
+<p>${item[2]}</p>
+<div class="demo-price">${food?"£"+item[3].toFixed(2):item[3]}</div>
+<br>
+<button class="demo-btn" onclick="${food?"addItem("+i+")":"selectDemoService("+i+")"}">
+${food?"Add to basket":"Enquire now"}
+</button>
+</div>
+`).join("")}
+</div>
+
+${food?`
+<div id="basket">
+<h3>Your example order</h3>
+<div id="basketItems">Your basket is empty.</div>
+<h3>Total: <span id="basketTotal">£0.00</span></h3>
+<button class="demo-btn" onclick="checkout()">Preview order</button>
+<p id="orderResult" role="status"></p>
+<p class="demo-note">Demonstration only. No payment or real order.</p>
+</div>
+`:""}
+
+</section>
+
+<section id="demoGallery">
+<h2>${food?"Freshly Inspired":"Our Inspiration Gallery"}</h2>
+<p class="demo-note">Illustrative photographs for this website concept.</p>
+<div class="demo-gallery">
+${s.gallery.map((img,i)=>`
+<img src="${photo(img,800)}" loading="lazy" alt="${s.industry} inspiration image ${i+1}">
+`).join("")}
+</div>
+</section>
+
+<section>
+<h2>Why Choose ${s.name}?</h2>
+<div class="grid">
+<div class="demo-card">
+<h3>Attention to detail</h3>
+<p>A website concept focused on showcasing quality and care.</p>
+</div>
+<div class="demo-card">
+<h3>Simple enquiries</h3>
+<p>Clear service information and an easy-to-use customer experience.</p>
+</div>
+<div class="demo-card">
+<h3>Designed around you</h3>
+<p>A flexible layout that can be customised for a real business.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Opening Hours</h2>
+<p class="demo-note">Example business hours</p>
+<div class="demo-hours">
+<div class="hour"><span>Monday – Friday</span><span>${food?"12pm – 10pm":"8am – 6pm"}</span></div>
+<div class="hour"><span>Saturday</span><span>${food?"12pm – 11pm":"9am – 4pm"}</span></div>
+<div class="hour"><span>Sunday</span><span>${food?"12pm – 9pm":"Closed"}</span></div>
+</div>
+</section>
+
+${!food?`
+<section id="demoContact">
+<h2>${s.action}</h2>
+<p class="demo-note">Try this example enquiry form. No real booking will be made.</p>
+<form class="demo-form" id="demoForm">
+<label for="demoName">Your name</label>
+<input id="demoName" required placeholder="Full name">
+<label for="demoEmail">Email address</label>
+<input id="demoEmail" type="email" required placeholder="Your email">
+<label for="demoService">Service required</label>
+<select id="demoService">
+${s.services.map(item=>`<option>${item[1]}</option>`).join("")}
+</select>
+<label for="demoMessage">Project details</label>
+<textarea id="demoMessage" required placeholder="Tell us what you need"></textarea>
+<button class="demo-btn" type="submit">Try demo enquiry</button>
+<p id="demoResult" role="status"></p>
+</form>
+</section>
+`:""}
+
+<section>
+<div class="demo-card" style="text-align:center">
+<h2>Want a website like this?</h2>
+<p>This demonstration was created by BrandForge Digital. Websites start from £99.</p>
+<a class="demo-btn" href="#contact">Get your own website →</a>
+</div>
+</section>
+
+<div class="demo-footer">
+<strong>${s.name} ${s.type}</strong>
+<p>Fictional business. Example services, prices and opening hours.</p>
+<p>Website demonstration by BrandForge Digital.</p>
+<a href="#portfolio">← Return to portfolio</a>
+</div>
+`;
+
+const form=document.getElementById("demoForm");
+if(form){
+form.addEventListener("submit",e=>{
+e.preventDefault();
+document.getElementById("demoResult").textContent=
+"Demo successful! This shows how a customer enquiry could work. No message or real booking has been sent.";
+});
+}
+
+document.title=s.name+" "+s.type+" | BrandForge Demo";
+window.scrollTo(0,0);
+}
+
+function goTo(id){
+const element=document.getElementById(id);
+if(element)element.scrollIntoView({behavior:"smooth"});
+}
+
+function selectDemoService(i){
+document.getElementById("demoService").selectedIndex=i;
+goTo("demoContact");
+}
+
+function addItem(i){
+basket.push(currentSite.services[i]);
+updateBasket();
+}
+
+function removeItem(i){
+basket.splice(i,1);
+updateBasket();
+}
+
+function updateBasket(){
+const total=basket.reduce((sum,item)=>sum+item[3],0);
+document.getElementById("basketItems").innerHTML=
+basket.length?basket.map((item,i)=>`
+<div class="basket-row">
+<span>${item[1]} — £${item[3].toFixed(2)}</span>
+<button class="remove" onclick="removeItem(${i})">Remove</button>
+</div>
+`).join(""):"Your basket is empty.";
+
+document.getElementById("basketTotal").textContent="£"+total.toFixed(2);
+document.getElementById("orderResult").textContent="";
+}
+
+function checkout(){
+document.getElementById("orderResult").textContent=
+basket.length?
+"Example order ready! This is a demonstration. No payment has been taken and no order has been placed.":
+"Add an item to your basket first.";
+}
+
+function route(){
+const hash=location.hash.slice(1);
+
+if(hash.startsWith("demo-")&&sites.some(s=>s.id===hash.slice(5))){
+renderDemo(hash.slice(5));
+}else{
+document.getElementById("demo").hidden=true;
+document.getElementById("mainSite").hidden=false;
+document.title="BrandForge Digital";
+
+requestAnimationFrame(()=>{
+const target=document.getElementById(hash);
+if(target)target.scrollIntoView();
+else window.scrollTo(0,0);
+});
+}
+}
+
+window.addEventListener("hashchange",route);
+route();
+
 </script>
 
 </body>
