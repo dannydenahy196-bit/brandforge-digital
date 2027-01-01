@@ -22,6 +22,7 @@ h1 span{color:#398aff}
 .hero p{color:#aab6ca;max-width:620px;margin:25px auto;font-size:18px}
 .btn{display:inline-block;background:#2475ff;color:white;padding:15px 28px;border-radius:9px;font-weight:bold;border:0;cursor:pointer;font-size:15px}
 .btn:hover{background:#1458ce}
+.outline{background:transparent;border:1px solid #398aff;margin-top:12px}
 section{padding:65px 6%;max-width:1250px;margin:auto}
 h2{font-size:36px;text-align:center;line-height:1.2}
 .subtitle{text-align:center;color:#aab6ca;margin-bottom:40px}
@@ -41,12 +42,14 @@ textarea{min-height:120px}
 label{font-size:14px;color:#c7d1e1}
 footer{text-align:center;padding:35px;color:#8492a8;border-top:1px solid #202b40;font-size:13px}
 .notice{font-size:13px;color:#aab6ca}
+.email{color:#70acff;overflow-wrap:anywhere}
 @media(max-width:600px){
 header{padding:18px}
 nav a{margin-left:8px;font-size:12px}
 .logo{font-size:19px}
 .hero{padding:75px 20px}
 section{padding:45px 20px}
+.contact{padding:22px}
 }
 </style>
 </head>
@@ -65,6 +68,8 @@ section{padding:45px 20px}
 <h1>Build your brand.<br><span>Grow your business.</span></h1>
 <p>Professional websites, powerful branding and digital design. Helping ambitious businesses make their mark without breaking the bank.</p>
 <a class="btn" href="#contact">Get a free quote →</a>
+<br>
+<a class="btn outline" href="mailto:quickdigitalstudio.uk@gmail.com">Email us</a>
 </div>
 
 <section id="services">
@@ -122,21 +127,25 @@ section{padding:45px 20px}
 <section>
 <h2>Why BrandForge?</h2>
 <div class="grid">
+
 <div class="card">
 <div class="symbol">⚡</div>
 <h3>Simple process</h3>
 <p>Clear communication from your first enquiry to your finished design.</p>
 </div>
+
 <div class="card">
 <div class="symbol">◇</div>
 <h3>Affordable pricing</h3>
 <p>Professional digital services without expensive agency fees.</p>
 </div>
+
 <div class="card">
 <div class="symbol">↗</div>
 <h3>Built for business</h3>
 <p>Modern designs focused on helping customers discover your business.</p>
 </div>
+
 </div>
 </section>
 
@@ -145,16 +154,17 @@ section{padding:45px 20px}
 <p class="subtitle">Tell us about your business and request a free quote.</p>
 
 <form class="contact" id="enquiry">
-<label>Your name</label>
+
+<label for="name">Your name</label>
 <input id="name" required placeholder="Full name">
 
-<label>Business name</label>
+<label for="business">Business name</label>
 <input id="business" placeholder="Your business">
 
-<label>Email address</label>
+<label for="email">Email address</label>
 <input id="email" type="email" required placeholder="Your email">
 
-<label>Service required</label>
+<label for="service">Service required</label>
 <select id="service">
 <option>Website design</option>
 <option>Logo design</option>
@@ -162,22 +172,42 @@ section{padding:45px 20px}
 <option>Other services</option>
 </select>
 
-<label>Tell us about your project</label>
+<label for="message">Tell us about your project</label>
 <textarea id="message" required placeholder="What would you like us to create?"></textarea>
 
-<button class="btn" type="submit">Send enquiry →</button>
-<p class="notice" id="status">No obligation. Request a free quote.</p>
+<button class="btn" type="submit">Prepare enquiry →</button>
+
+<p class="notice" id="status" aria-live="polite">
+This opens your email app so you can send your enquiry directly to us.
+</p>
+
+<p class="notice">Prefer to email us directly?</p>
+
+<a class="email" href="mailto:quickdigitalstudio.uk@gmail.com">
+quickdigitalstudio.uk@gmail.com
+</a>
+
+<p class="notice">
+We use your enquiry details to respond to your request and discuss your project.
+</p>
+
 </form>
 </section>
 
 <footer>
 <div class="logo">BRAND<span>FORGE.</span></div>
 <p>Building brands. Growing businesses.</p>
+
+<a class="email" href="mailto:quickdigitalstudio.uk@gmail.com">
+quickdigitalstudio.uk@gmail.com
+</a>
+
+<p>Independent digital design studio</p>
 <p>© 2027 BrandForge Digital</p>
 </footer>
 
 <script>
-const CONTACT_EMAIL = "YOUR_EMAIL_HERE";
+const CONTACT_EMAIL = "quickdigitalstudio.uk@gmail.com";
 
 function choose(service){
 document.getElementById("service").value=service;
@@ -186,19 +216,21 @@ document.getElementById("service").value=service;
 document.getElementById("enquiry").addEventListener("submit",function(e){
 e.preventDefault();
 
-if(CONTACT_EMAIL==="YOUR_EMAIL_HERE"){
-document.getElementById("status").textContent="Contact email is not configured yet.";
-return;
-}
-
 const value=id=>document.getElementById(id).value;
+
 const subject="BrandForge Digital - New enquiry";
+
 const body=
+"Hello BrandForge Digital,\n\n"+
 "Name: "+value("name")+"\n"+
 "Business: "+value("business")+"\n"+
 "Email: "+value("email")+"\n"+
 "Service: "+value("service")+"\n\n"+
-value("message");
+"Project details:\n"+value("message")+"\n\n"+
+"Please contact me to discuss a quote.";
+
+document.getElementById("status").textContent=
+"Your enquiry is ready. Press send in your email app to complete it.";
 
 window.location.href="mailto:"+CONTACT_EMAIL+
 "?subject="+encodeURIComponent(subject)+
