@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b12">
+<title>BrandForge Digital | Build Your Brand</title>
+<meta name="description" content="Affordable website design, branding and digital services for businesses.">
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:#080b12;color:#fff;font-family:Arial,sans-serif;line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 6%;border-bottom:1px solid #202b40;background:#080b12}
+.logo{font-size:23px;font-weight:900;letter-spacing:-1px}
+.logo span{color:#398aff}
+a{text-decoration:none;color:inherit}
+nav a{font-size:14px;margin-left:15px}
+.hero{text-align:center;padding:100px 20px;background:radial-gradient(ellipse at top,#142e58,transparent 75%)}
+.tag{color:#70acff;font-size:12px;font-weight:bold;letter-spacing:3px}
+h1{font-size:clamp(42px,8vw,85px);line-height:1.05;letter-spacing:-2px;margin:25px auto;max-width:900px}
+h1 span{color:#398aff}
+.hero p{color:#aab6ca;max-width:620px;margin:25px auto;font-size:18px}
+.btn{display:inline-block;background:#2475ff;color:white;padding:15px 28px;border-radius:9px;font-weight:bold;border:0;cursor:pointer;font-size:15px}
+.btn:hover{background:#1458ce}
+section{padding:65px 6%;max-width:1250px;margin:auto}
+h2{font-size:36px;text-align:center;line-height:1.2}
+.subtitle{text-align:center;color:#aab6ca;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#101722;border:1px solid #26344b;padding:28px;border-radius:16px}
+.card:hover{border-color:#398aff}
+.symbol{font-size:32px;color:#398aff}
+.card p{color:#aab6ca}
+.price{font-size:38px;font-weight:bold;color:#70acff}
+.price small{font-size:14px;color:#aab6ca}
+ul{padding-left:20px;color:#c7d1e1}
+.featured{border:1px solid #398aff}
+.label{color:#70acff;font-size:12px;letter-spacing:2px;font-weight:bold}
+.contact{background:#101722;border-radius:20px;padding:35px;max-width:750px;margin:auto}
+input,select,textarea{width:100%;padding:15px;margin:8px 0 18px;background:#080b12;color:white;border:1px solid #33415a;border-radius:8px;font:inherit}
+textarea{min-height:120px}
+label{font-size:14px;color:#c7d1e1}
+footer{text-align:center;padding:35px;color:#8492a8;border-top:1px solid #202b40;font-size:13px}
+.notice{font-size:13px;color:#aab6ca}
+@media(max-width:600px){
+header{padding:18px}
+nav a{margin-left:8px;font-size:12px}
+.logo{font-size:19px}
+.hero{padding:75px 20px}
+section{padding:45px 20px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">BRAND<span>FORGE.</span></div>
+<nav>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="tag">INDEPENDENT DIGITAL STUDIO</div>
+<h1>Build your brand.<br><span>Grow your business.</span></h1>
+<p>Professional websites, powerful branding and digital design. Helping ambitious businesses make their mark without breaking the bank.</p>
+<a class="btn" href="#contact">Get a free quote →</a>
+</div>
+
+<section id="services">
+<h2>Everything your brand needs.</h2>
+<p class="subtitle">Affordable digital solutions for businesses of all sizes.</p>
+
+<div class="grid">
+
+<div class="card featured">
+<div class="label">WEBSITE DESIGN</div>
+<h3>Launch your business online</h3>
+<div class="price"><small>From</small> £99</div>
+<p>A modern website designed around your business.</p>
+<ul>
+<li>Professional landing page</li>
+<li>Mobile-friendly design</li>
+<li>Contact information</li>
+<li>Basic SEO setup</li>
+<li>Custom colours and branding</li>
+</ul>
+<a class="btn" href="#contact" onclick="choose('Website design')">Get started</a>
+</div>
+
+<div class="card">
+<div class="label">LOGO & BRANDING</div>
+<h3>Make your brand stand out</h3>
+<div class="price"><small>From</small> £25</div>
+<p>Give your business a distinctive visual identity.</p>
+<ul>
+<li>Custom logo concept</li>
+<li>Brand colours</li>
+<li>Digital logo files</li>
+<li>Social media profile design</li>
+</ul>
+<a class="btn" href="#contact" onclick="choose('Logo design')">Get started</a>
+</div>
+
+<div class="card">
+<div class="label">SOCIAL MEDIA</div>
+<h3>Get your business noticed</h3>
+<div class="price"><small>From</small> £15</div>
+<p>Eye-catching graphics to promote your services.</p>
+<ul>
+<li>Promotional graphics</li>
+<li>Social media posts</li>
+<li>Business advertisements</li>
+<li>Custom digital designs</li>
+</ul>
+<a class="btn" href="#contact" onclick="choose('Social media graphics')">Get started</a>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Why BrandForge?</h2>
+<div class="grid">
+<div class="card">
+<div class="symbol">⚡</div>
+<h3>Simple process</h3>
+<p>Clear communication from your first enquiry to your finished design.</p>
+</div>
+<div class="card">
+<div class="symbol">◇</div>
+<h3>Affordable pricing</h3>
+<p>Professional digital services without expensive agency fees.</p>
+</div>
+<div class="card">
+<div class="symbol">↗</div>
+<h3>Built for business</h3>
+<p>Modern designs focused on helping customers discover your business.</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Let's build something.</h2>
+<p class="subtitle">Tell us about your business and request a free quote.</p>
+
+<form class="contact" id="enquiry">
+<label>Your name</label>
+<input id="name" required placeholder="Full name">
+
+<label>Business name</label>
+<input id="business" placeholder="Your business">
+
+<label>Email address</label>
+<input id="email" type="email" required placeholder="Your email">
+
+<label>Service required</label>
+<select id="service">
+<option>Website design</option>
+<option>Logo design</option>
+<option>Social media graphics</option>
+<option>Other services</option>
+</select>
+
+<label>Tell us about your project</label>
+<textarea id="message" required placeholder="What would you like us to create?"></textarea>
+
+<button class="btn" type="submit">Send enquiry →</button>
+<p class="notice" id="status">No obligation. Request a free quote.</p>
+</form>
+</section>
+
+<footer>
+<div class="logo">BRAND<span>FORGE.</span></div>
+<p>Building brands. Growing businesses.</p>
+<p>© 2027 BrandForge Digital</p>
+</footer>
+
+<script>
+const CONTACT_EMAIL = "YOUR_EMAIL_HERE";
+
+function choose(service){
+document.getElementById("service").value=service;
+}
+
+document.getElementById("enquiry").addEventListener("submit",function(e){
+e.preventDefault();
+
+if(CONTACT_EMAIL==="YOUR_EMAIL_HERE"){
+document.getElementById("status").textContent="Contact email is not configured yet.";
+return;
+}
+
+const value=id=>document.getElementById(id).value;
+const subject="BrandForge Digital - New enquiry";
+const body=
+"Name: "+value("name")+"\n"+
+"Business: "+value("business")+"\n"+
+"Email: "+value("email")+"\n"+
+"Service: "+value("service")+"\n\n"+
+value("message");
+
+window.location.href="mailto:"+CONTACT_EMAIL+
+"?subject="+encodeURIComponent(subject)+
+"&body="+encodeURIComponent(body);
+});
+</script>
+
+</body>
+</html>
